@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jasa Desain Kaos</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+            min-height: 100vh;
+        }
+
+      
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 30px;
+            background: #ffffff;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        nav .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #ff4b4b;
+        }
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 25px;
+        }
+        nav ul li a {
+            text-decoration: none;
+            color: #333;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+        nav ul li a:hover {
+            color: #ff4b4b;
+        }
+
+       
+        header {
+            background-image: url('https://i.pinimg.com/736x/82/b1/d4/82b1d4367a4dd383dae6327f31ea0754.jpg');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            color: rgb(252, 250, 250);
+            padding: 90px 20px;
+            text-align: center;
+            position: relative;
+            opacity: 100%;
+            -webkit-text-stroke: 1px rgb(6, 1, 4);
+            font-family: 'Montserrat', sans-serif; 
+            height: 100vh; 
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+       
+        header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.3); 
+            z-index: 1;
+        }
+        header h1, header p, header .btn {
+            position: relative;
+            z-index: 2;
+        }
+        header h1 {
+            font-size: 60px; 
+            margin: 0;
+        }
+        header p {
+            font-size: 24px; 
+            margin-top: 10px;
+        }
+        .btn {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 15px 35px; 
+            background: #ffffff;
+            color: #ff4b4b;
+            border-radius: 8px;
+            font-weight: bold;
+            text-decoration: none;
+            transition: 0.3s;
+            font-size: 18px; 
+        }
+        .btn:hover {
+            background: #e50505;
+        }
+
+    
+        .section {
+            padding: 80px 40px; 
+            text-align: center;
+            background: white;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        .section h2 {
+            font-size: 36px; 
+            margin-bottom: 40px;
+        }
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); 
+            gap: 30px; 
+            margin-top: 30px;
+        }
+        .card {
+            background: #ffffff;
+            padding: 30px; 
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        .card h3 {
+            font-size: 24px; 
+        }
+        .card p {
+            font-size: 16px;
+        }
+
+       
+        #portofolio {
+            background: #fff7f5;
+            padding: 80px 40px; 
+            text-align: center;
+            min-height: 100vh;
+            flex-direction: column;
+            justify-content: center;
+        }
+        #portofolio h2 {
+            font-size: 36px;
+            margin-bottom: 40px;
+        }
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); 
+            gap: 30px;
+            margin-top: 30px;
+        }
+        .gallery div {
+            background: white;
+            padding: 20px; 
+            border-radius: 12px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        .gallery img {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+            margin-bottom: 10px;
+        }
+        .gallery p {
+            font-size: 16px; 
+        }
+
+        
+        #contact {
+            background: #ffffff;
+            padding: 80px 40px; 
+            text-align: center;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        #contact h2 {
+            font-size: 36px;
+            margin-bottom: 40px;
+             font-family: 'Montserrat', sans-serif; 
+        }
+        form {
+            max-width: 500px; 
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(228, 29, 29, 0.1);
+        }
+        form input, form textarea {
+            width: 100%;
+            padding: 15px; 
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            font-size: 16px; 
+        }
+        form button {
+            width: 100%;
+            padding: 15px; 
+            background: #ff4b4b;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 18px; 
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        form button:hover {
+            background: #e63e3e;
+        }
+
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            background: #222;
+            color: white;
+            margin-top: 40px;
+        }
+        footer p {
+            font-size: 16px; 
+        }
+        .para{
+            color: rgb(248, 33, 5); 
+            
+        }
+        .judul {
+            color: #fcfbfb;
+        }
+
+        
+        @media (max-width: 758px) {
+            nav {
+                padding: 10px 15px;
+            }
+            nav ul {
+                gap: 15px;
+            }
+            header {
+                padding: 50px 15px;
+                height: 100vh; 
+            }
+            header h1 {
+                font-size: 40px; 
+            }
+            header p {
+                font-size: 18px;
+            }
+            .btn {
+                padding: 12px 25px;
+                font-size: 16px;
+            }
+            .section, #portofolio, #contact {
+                padding: 50px 20px;
+                min-height: 100vh;
+            }
+            .section h2, #portofolio h2, #contact h2 {
+                font-size: 28px;
+            }
+            .features {
+                grid-template-columns: 1fr; 
+                gap: 20px;
+            }
+            .card {
+                padding: 20px;
+            }
+            .card h3 {
+                font-size: 20px;
+            }
+            .card p {
+                font-size: 14px;
+            }
+            .gallery {
+                grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+                gap: 20px;
+            }
+            .gallery div {
+                padding: 15px;
+            }
+            form {
+                max-width: 100%;
+                padding: 20px;
+            }
+            form input, form textarea {
+                padding: 12px;
+                font-size: 14px;
+            }
+            form button {
+                padding: 12px;
+                font-size: 16px;
+            }
+            footer {
+                padding: 20px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            header h1 {
+                font-size: 30px; 
+            }
+            header p {
+                font-size: 16px;
+            }
+            .btn {
+                padding: 10px 20px;
+                font-size: 14px;
+            }
+            .section h2, #portofolio h2, #contact h2 {
+                font-size: 24px;
+            }
+            .features {
+                grid-template-columns: 1fr; 
+            }
+            .gallery {
+                grid-template-columns: 1fr; 
+            }
+            .card h3 {
+                font-size: 18px;
+            }
+            .card p {
+                font-size: 12px;
+            }
+            .gallery p {
+                font-size: 14px;
+            }
+            form input, form textarea {
+                padding: 10px;
+                font-size: 12px;
+            }
+            form button {
+                padding: 10px;
+                font-size: 14px;
+            }
+            footer p {
+                font-size: 14px;
+            }
+            .order {
+                 font-family: 'Montserrat', sans-serif; 
+                 color:#e50505;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">Kang.Desain</div>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            
+            <li><a href="#contact">Order</a></li>
+        </ul>
+    </nav>
+
+    <header id="home">
+        <h1 class="judul">Jasa Desain Kaos </h1>
+        <h2 class="para">Terima jasa desain kaos custom, brand clothing, komunitas, event, dan kebutuhan lainnya.</h2>
+        <a href="#fitur" class="btn">Lihat Layanan</a>
+    </header>
+    
+
+    <section class="section" id="fitur">
+        <h2>Layanan Kami</h2>
+        <div class="features">
+            <div class="card">
+                <h3>Desain Kaos Custom</h3>
+                <p>Buat desain sesuai keinginanmu: simple, minimalis, sampai ilustrasi detail.</p>
+            </div>
+            <div class="card">
+                <h3>Desain Brand Clothing</h3>
+                <p>Cocok untuk kamu yang ingin membangun brand fashion sendiri.</p>
+            </div>
+            <div class="card">
+                <h3>Desain Komunitas/Event</h3>
+                <p>Kaos gathering, komunitas, sekolah, kampus, dan banyak lagi.</p>
+            </div>
+                        <div class="card">
+                <h3>Mockup Desain</h3>
+                <p>mengaplikasikan desain ke produk</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="portofolio">
+        <h1>Portofolio Desain</h1>
+        <div class="gallery">
+            <div>
+                <img src="WhatsApp Image 2025-12-09 at 03.57.13 (1).jpeg" alt="Contoh Kaos 1">
+                <p>Contoh Kaos 1</p>
+            </div>
+            <div>
+                <img src="WhatsApp Image 2025-12-09 at 03.57.13 (2).jpeg" alt="Contoh Kaos 2">
+                <p>Contoh Kaos 2</p>
+            </div>
+            <div>
+                <img src="WhatsApp Image 2025-12-09 at 03.57.13.jpeg" alt="Contoh Kaos 3">
+                <p>Contoh Kaos 3</p>
+            </div>
+            <div>
+                <img src="INDONESIAN FOOTBALL CULTURE CUSTOM SPEZIAL FOOTBALL T-SHIRT.jpg" alt="Contoh Kaos 4">
+                <p>Contoh Desain 4</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Hubungi Kami</h2>
+        <form>
+            <input type="text" placeholder="Nama Anda" required>
+            <input type="email" placeholder="Email Anda" required>
+            <textarea rows="5" placeholder="Pesan / Permintaan Desain" required></textarea>
+            <button type="submit">Kirim</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 KangDesain.id — Jasa Desain Kaos </p>
+    </footer>
+</body>
+</html>
